@@ -167,7 +167,7 @@ Contributions are welcome, from code to ideas. Read [CONTRIBUTING.md](CONTRIBUTI
 
 ## Author
 
-Built by **Anthony Verbois**, product leader with 10+ years in B2B SaaS. I use LiveOST with my own squad every day, and it changes with what we learn.
+Built by **Anthony Verbois**, product leader with 10+ years in B2B SaaS. I test LiveOST with my own squad, and it changes with what we learn.
 Questions, ideas or feedback: open an issue, or reach me on [LinkedIn](https://www.linkedin.com/in/anthony-verbois-23789161/).
 
 ## License
